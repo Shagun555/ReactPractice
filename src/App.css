@@ -1,0 +1,90 @@
+body{
+  text-align: center;
+}
+.header{
+  text-align: center;
+  background-color: navy;
+  color:white;
+ margin:0;
+  height:50px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.text{
+  margin-top: 20px;
+  width:450px;
+  height:200px
+}
+.addtask{
+    margin-top: 40px; 
+  width:450px;
+  color:white;
+  background-color: navy;
+ height:40px;
+}
+
+
+.addtask:hover {
+  background-color: #0056b3;
+}
+
+.task-list {
+  max-width: 500px;
+  margin: 30px auto;
+}
+
+
+
+.task-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+
+}
+
+#edit {
+  padding: 6px 14px;
+  font-size: 15px;
+  color: white;
+  border:0px solid red;
+  background-color: red;
+ border-top-right-radius: 10px;
+   border-bottom-left-radius: 10px;
+}
+
+.task-list {
+  max-height: 600px;
+  overflow-y: auto;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  max-width: 700px;
+  margin-top: 20px;
+  background-color: white;
+}
+ .innerdiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+  padding: 10px;
+  border-left: 2px solid red;
+  
+}
+
+#delete {
+  margin-left: 10px;
+  padding: 5px 10px;
+  background-color:navy;
+  border:0px solid navy;
+  border-top-right-radius: 10px;
+ border-bottom-left-radius: 10px;
+  font-size: 15px;
+  color:white
+   
+}
